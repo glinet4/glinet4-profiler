@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived (2026-11-30).** The glinet4 project is no longer maintained, and this repository is read-only. The releases stay on PyPI, yanked, for anyone pinned to them.
+
 <p align="center">
   <img alt="glinet4" src="https://raw.githubusercontent.com/glinet4/branding/main/assets/logo_universal.png" width="300">
 </p>
